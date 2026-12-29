@@ -1,0 +1,22 @@
+ابدأ من هنا — لعبة «التاجر»
+==========================
+
+اللعبة النهائية موجودة كملفات عادية (بدون ضغط) داخل مجلد:
+
+    merchant-vn/
+
+لتشغيلها: افتح merchant-vn/index.html في المتصفح، أو ضعه في GameLoop كصفحة HTML محلية.
+
+الهيكل:
+- merchant-vn/index.html          الواجهة الرئيسية
+- merchant-vn/css/style.css       التنسيق
+- merchant-vn/js/core.js          المحرك
+- merchant-vn/js/ui.js            الواجهة والصوت والتأثيرات
+- merchant-vn/scenes/             المشاهد (scene00 ... scene10 + scene_secret)
+- merchant-vn/characters/         صور الشخصيات (تعابير ووضعيات)
+- merchant-vn/monsters/           صور الوحوش
+- merchant-vn/backgrounds/        الخلفيات
+- merchant-vn/music/              الموسيقى
+- merchant-vn/sfx/                المؤثرات والأصوات المحيطة
+
+ملاحظة صادقة: لم تُختبر اللعبة على متصفح أو جهاز حقيقي؛ الاختبار تم في بيئة محاكاة DOM.
