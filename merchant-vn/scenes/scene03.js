@@ -1,0 +1,45 @@
+/* المشهد 3 — المخيم (ليل) */
+SCENES.scene03 = {
+  id:'scene03',
+  title:'المشهد 3 — المخيم',
+  bg:'camp_night',
+  music:'camp_soft',
+  ambient:'fire_crackle',
+  tension:0.1,
+  next:'scene04',
+  script:[
+    {t:'fx', name:'fade-in'},
+    {t:'narr', text:'نار صغيرة، وصراصير تكسر سكون الغابة. أربعة أشخاص حول نار لا تكفي لتدفئة قرية.'},
+    {t:'show', who:'sami', pose:'laugh', at:'center', size:2, expr:'smile'},
+    {t:'say', who:'sami', pose:'laugh', expr:'smile', at:'center', text:'عندما نعود سأفتح دكان ألعاب سحرية. وأنت يا شريكي مالك.'},
+    {t:'show', who:'malik', pose:'sit', at:'right', size:2, expr:'smile'},
+    {t:'say', who:'malik', pose:'sit', expr:'smile', at:'right', text:'نصيبي بالمئة ستون.'},
+    {t:'say', who:'sami', pose:'surprised', expr:'surprised', at:'center', text:'ستون؟ من يصنعها!'},
+    {t:'show', who:'rami', pose:'excited', at:'left', size:2, expr:'smile'},
+    {t:'say', who:'rami', pose:'excited', expr:'smile', at:'left', text:'أنا سأصنعها! سأشتري عقدًا من العظم وأبيعه للقصر بثلاثة أضعاف.'},
+    {t:'show', who:'lina', pose:'heal', at:'farleft', size:2, expr:'smile'},
+    {t:'say', who:'lina', pose:'heal', expr:'smile', at:'farleft', text:'واحد منكم فقط هو من سيُغلق دكانًا، وأنا سأحرص أن يكون دخله قليلًا.'},
+    {t:'say', who:'rami', pose:'stand', expr:'neutral', at:'left', text:'لماذا تركت القتال يا مالك؟'},
+    {t:'say', who:'malik', pose:'sit', expr:'sad', at:'right', text:'كنت لأجيده… ولم أكن أعرف لمن أقاتل.'},
+    {t:'say', who:'sami', pose:'stand', expr:'neutral', at:'center', text:'والآن؟'},
+    {t:'say', who:'malik', pose:'think', expr:'neutral', at:'right', text:'الآن أعرف. ومن يعرف لا يعود.'},
+    {t:'say', who:'lina', pose:'heal', expr:'neutral', at:'farleft', text:'احتفظ بها، ستحتاجها.'},
+    {t:'narr', text:'لينا تضع ضمادة في يد سامي. ابتسامتها هادئة، وكلماتها أقل مما تريد.'},
+    {t:'say', who:'sami', pose:'laugh', expr:'smile', at:'center', text:'سبعون بالمئة يا لينا، وسأشتكي لكل زبون أنكِ أرخص مسعفة في المملكة.'},
+    {t:'choice', options:[
+      {text:'«لا بطولات غدًا»', set:{speech:'no_hero'}},
+      {text:'«أثق بكم»', set:{speech:'trust'}}
+    ]},
+    {t:'label', id:'after_choice'},
+    {t:'if', cond:{flag:'speech'}, goto:'trust_line'},
+    {t:'say', who:'malik', pose:'stand', expr:'neutral', at:'right', text:'لا بطولات غدًا. من يموت لا يحكي، ومن يحكي لا يتذكر.'},
+    {t:'goto', to:'night_end'},
+    {t:'label', id:'trust_line'},
+    {t:'say', who:'malik', pose:'stand', expr:'smile', at:'right', text:'أثق بكم. اثبتوا أن ثقتي لم تكن أغلى بضاعة خسرتها.'},
+    {t:'label', id:'night_end'},
+    {t:'say', who:'rami', pose:'stand', expr:'smile', at:'left', text:'سنريكم. غدًا ننهي هذا ونعود قبل أن يبرد الشاي.'},
+    {t:'narr', text:'نام الثلاثة واحدًا تلو الآخر. مالك بقي آخر من يحرس، يعدّ النقود ولا يعدّ النجوم.'},
+    {t:'fx', name:'vignette'},
+    {t:'wait', ms:900}
+  ]
+};

@@ -1,0 +1,38 @@
+/* المشهد 1 — المدخل (قرية غربًا) */
+SCENES.scene01 = {
+  id:'scene01',
+  title:'المشهد 1 — المدخل',
+  bg:'village_gate',
+  filter:'night',
+  music:'village_calm',
+  ambient:'wind_far',
+  tension:0.2,
+  next:'scene02',
+  script:[
+    {t:'fx', name:'fade-in'},
+    {t:'narr', text:'رنين حدّادة، غبار بعيد، والقرويون يُغلقون أبوابهم. دخان يرتفع من البيوت الغربية. العربة توقفت.'},
+    {t:'show', who:'rami', pose:'excited', at:'right', size:2, expr:'smile'},
+    {t:'say', who:'rami', pose:'excited', expr:'smile', at:'right', text:'أين هؤلاء الوحوش؟ أخيرًا!'},
+    {t:'show', who:'lina', pose:'stand', at:'left', size:2, expr:'neutral'},
+    {t:'say', who:'lina', pose:'stand', expr:'neutral', at:'left', text:'انظر إلى النوافذ. إنهم خائفون أيضًا. اخفض صوتك.'},
+    {t:'show', who:'sami', pose:'laugh', at:'center', size:2, expr:'smile'},
+    {t:'say', who:'sami', pose:'laugh', expr:'smile', at:'center', text:'خائفون طبعًا. لقد رأوا وجه رامي.'},
+    {t:'show', who:'malik', pose:'stand', at:'center', size:3, expr:'neutral', dim:false},
+    {t:'say', who:'malik', pose:'stand', expr:'neutral', at:'center', text:'نحن هنا للكلام أولًا. أيديكم بعيدة عن الأسلحة.'},
+    {t:'hide', who:'rami'},
+    {t:'hide', who:'lina'},
+    {t:'hide', who:'sami'},
+    {t:'show', who:'haroun', pose:'stand', at:'left', size:2, expr:'sad'},
+    {t:'say', who:'haroun', pose:'stand', expr:'sad', at:'left', text:'تأخرتم ثلاث ليالٍ وهم يأخذون ما يشاءون.'},
+    {t:'say', who:'malik', pose:'stand', expr:'neutral', at:'center', text:'ماذا يأخذون بالضبط؟'},
+    {t:'sfx', name:'heartbeat'},
+    {t:'fx', name:'heartbeat'},
+    {t:'say', who:'haroun', pose:'stand', expr:'sad', at:'left', text:'كل شيء...'},
+    {t:'narr', text:'نفس في نفسه. مالك يعرف متى يكذب الزبون.'},
+    {t:'say', who:'malik', pose:'think', expr:'neutral', at:'center', text:'لا تحلف لي يا مختار. أنا تاجر، وأعرف رائحة البضاعة المسمومة.'},
+    {t:'say', who:'haroun', pose:'stand', expr:'angry', at:'left', text:'لا تكن ذكيًا أكثر من اللازم. ادخل وانظر بنفسك.'},
+    {t:'say', who:'malik', pose:'stand', expr:'neutral', at:'center', text:'هذا بالضبط ما نويته.'},
+    {t:'fx', name:'fade-out'},
+    {t:'wait', ms:600}
+  ]
+};

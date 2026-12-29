@@ -1,0 +1,37 @@
+/* المشهد 5 — الزقاق المحترق: سامي */
+SCENES.scene05 = {
+  id:'scene05',
+  title:'المشهد 5 — الزقاق المحترق',
+  bg:'burning_alley',
+  music:'camp_soft',
+  ambient:'fire_crackle',
+  tension:0.15,
+  next:'scene06',
+  script:[
+    {t:'fx', name:'fade-in'},
+    {t:'narr', text:'نار في كل اتجاه، وطفلتان تبكيان تحت سقف ينهار.'},
+    {t:'show', who:'sami', pose:'cast', at:'center', size:3, expr:'sad'},
+    {t:'say', who:'sami', pose:'cast', expr:'sad', at:'center', text:'خذوهما! لا تقف تنظر يا تاجر!'},
+    {t:'show', who:'malik', pose:'stand', at:'left', size:3, expr:'surprised'},
+    {t:'say', who:'malik', pose:'stand', expr:'surprised', at:'left', text:'اتركه! سنجد طريقًا آخر!'},
+    {t:'sfx', name:'rumble'},
+    {t:'fx', name:'shake'},
+    {t:'say', who:'sami', pose:'cast', expr:'smile', at:'center', text:'حسنًا… خذ السبعين بالمئة.'},
+    {t:'fx', name:'zoom'},
+    {t:'wait', ms:1500},
+    {t:'sfx', name:'magic'},
+    {t:'fx', name:'whiteout'},
+    {t:'musicStop'},
+    {t:'ambientStop'},
+    {t:'wait', ms:2600},
+    {t:'narr', text:'حين ينقشع الغبار لا يبقى إلا الضمادة.'},
+    {t:'show', who:'rami', pose:'battle', at:'right', size:3, expr:'angry'},
+    {t:'say', who:'rami', pose:'battle', expr:'angry', at:'right', text:'سأقتلهم جميعًا!'},
+    {t:'show', who:'lina', pose:'kneel', at:'center', size:2, expr:'sad'},
+    {t:'say', who:'lina', pose:'kneel', expr:'sad', at:'center', text:'رامي… ليس الآن. ليس هكذا.'},
+    {t:'say', who:'malik', pose:'think', expr:'sad', at:'left', text:'(كان يضحك على السبعين بالمئة. لم يكن يضحك على شيء.)'},
+    {t:'say', who:'malik', pose:'stand', expr:'neutral', at:'left', text:'سنأخذ ثأرنا منهم جميعًا. لكن ليس بسيف رامي الغاضب.'},
+    {t:'fx', name:'vignette'},
+    {t:'wait', ms:800}
+  ]
+};

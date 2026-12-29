@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b0a12">
+<title>التاجر — رواية بصرية</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ======= شاشة العنوان ======= -->
+  <section id="screen-menu" class="screen">
+    <div id="menu-bg" class="menu-bg"></div>
+    <div class="menu-shade"></div>
+    <div class="menu-inner">
+      <div id="logo" class="logo" role="button" aria-label="الشعار">
+        <span class="logo-main">التاجر</span>
+        <span class="logo-sub">رواية بصرية — فصل واحد</span>
+      </div>
+      <nav class="menu-nav">
+        <button class="btn big" id="btn-new">بداية جديدة</button>
+        <button class="btn big" id="btn-continue">متابعة</button>
+        <button class="btn" id="btn-gallery">المعرض</button>
+        <button class="btn" id="btn-settings">الإعدادات</button>
+        <button class="btn" id="btn-credits">عن العمل</button>
+      </nav>
+      <div class="menu-foot">
+        <span id="menu-progress"></span>
+        <span class="hint">تعمل دون اتصال • HTML / CSS / JavaScript</span>
+      </div>
+    </div>
+    <div id="menu-sun" class="menu-sun" title=""></div>
+  </section>
+
+  <!-- ======= شاشة اللعب ======= -->
+  <section id="screen-game" class="screen hidden">
+    <div id="stage" class="stage">
+      <div id="bg" class="bg"></div>
+      <div id="sprites" class="sprites"></div>
+      <div id="fx" class="fx"></div>
+      <div id="fx-top" class="fx-top"></div>
+    </div>
+
+    <header id="topbar">
+      <button class="tbtn" id="btn-menu" aria-label="القائمة">☰</button>
+      <div id="scene-title" class="scene-title"></div>
+      <div class="top-actions">
+        <button class="tbtn" id="btn-log" aria-label="السجل">السجل</button>
+        <button class="tbtn" id="btn-back" aria-label="رجوع">◀</button>
+        <button class="tbtn" id="btn-skip" aria-label="تخطي">تخطي ⏭</button>
+        <button class="tbtn" id="btn-save" aria-label="حفظ">حفظ</button>
+      </div>
+    </header>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <div id="dlg" class="dlg">
+      <div id="portrait" class="portrait"><img id="portrait-img" alt=""></div>
+      <div class="dlg-body">
+        <div id="dlg-name" class="dlg-name"></div>
+        <div id="dlg-text" class="dlg-text"></div>
+        <div id="next-mark" class="next-mark">▼</div>
+      </div>
+    </div>
+
+    <div id="choices" class="choices hidden"></div>
+  </section>
+
+  <!-- ======= شاشة النهاية ======= -->
+  <section id="screen-ending" class="screen hidden">
+    <div id="ending-bg" class="menu-bg"></div>
+    <div class="menu-shade"></div>
+    <div class="ending-inner">
+      <div class="ending-label">النهاية</div>
+      <h1 id="ending-title"></h1>
+      <p id="ending-text"></p>
+      <div id="ending-stats" class="ending-stats"></div>
+      <nav class="menu-nav">
+        <button class="btn big" id="btn-ending-menu">القائمة الرئيسية</button>
+        <button class="btn" id="btn-ending-replay">إعادة الفصل</button>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ======= نافذة منبثقة عامة ======= -->
+  <div id="overlay" class="overlay hidden">
+    <div id="overlay-box" class="overlay-box">
+      <button id="overlay-close" class="overlay-close" aria-label="إغلاق">✕</button>
+      <div id="overlay-content"></div>
+    </div>
+  </div>
+
+  <div id="rotate-hint" class="rotate-hint">أدر الجهاز أفقيًا لتجربة أفضل</div>
+</div>
+
+<script src="js/core.js"></script>
+<script src="js/ui.js"></script>
+<script src="scenes/scene00.js"></script>
+<script src="scenes/scene01.js"></script>
+<script src="scenes/scene02.js"></script>
+<script src="scenes/scene03.js"></script>
+<script src="scenes/scene04.js"></script>
+<script src="scenes/scene05.js"></script>
+<script src="scenes/scene06.js"></script>
+<script src="scenes/scene07.js"></script>
+<script src="scenes/scene08.js"></script>
+<script src="scenes/scene09.js"></script>
+<script src="scenes/scene10.js"></script>
+<script src="scenes/scene_secret.js"></script>
+</body>
+</html>
